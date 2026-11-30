@@ -2,6 +2,8 @@
 
 Landing page + agenda online para o **Studio Laudiceia Santos** (salão feminino, masculino e infantil · Vila Carmosina, Itaquera – SP), no mesmo modelo usado na Elo Beleza. **Sem backend**: dados mock + `localStorage`.
 
+**No ar:** https://studio-laudiceia-santos.vercel.app
+
 **Diferença principal:** não há lembretes por WhatsApp. O lembrete é um **evento no calendário do próprio celular da cliente**, com alarmes que ela escolhe.
 
 ## Rodar
