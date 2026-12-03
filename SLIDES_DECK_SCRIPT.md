@@ -1,9 +1,40 @@
 # Roteiro do Deck · Studio Laudicéia Santos
 
+| Campo | Valor |
+|---|---|
+| Cliente | Laudicéia Santos, dona do Studio Laudicéia Santos (salão feminino, masculino e infantil) |
+| Local | Rua Harry Dannenberg, 405 · Vila Carmosina, Itaquera · São Paulo/SP |
+| MVP no ar | `https://studio-laudiceia-santos.vercel.app` |
+| Estágio do negócio | Respondeu à prospecção (planilha "Base de prospecção · Zona Leste SP") |
+| Data | 03/12/2026 |
+| Duração do pitch | 02:00 · 7 slides |
+| Oferta | R$ 1.000,00 · entrega em até 5 dias úteis · sinal de R$ 100,00 (10%) |
+
 > **Para quem é este arquivo:** o agente que vai gerar os slides. Aplique a identidade visual do apresentador (Anderson Reis). As indicações abaixo são só de **estrutura e layout**; não definem cores nem fontes.
 > **Sincronia:** cada slide corresponde a um bloco `[SLIDE N]` em `SPOKEN_PITCH_SCRIPT.md`.
-> **Duração total:** 02:00 (7 slides).
-> **MVP no ar:** `https://studio-laudiceia-santos.vercel.app`
+> **Funcionalidades detalhadas:** `FUNCIONALIDADES_DO_PROJETO.md`.
+
+---
+
+## Resumo executivo
+
+O Studio Laudicéia Santos já é encontrado on-line, pela listagem na Fresha. Só que o botão de reserva leva a cliente a **"Ligar para fazer reserva"**, a agenda é manual e não há lembrete nem página própria. O potencial existe: a procura já chega, falta transformar essa procura em horário marcado sem depender de resposta.
+
+O pitch mostra que a solução **já existe e tem o nome dela**: uma landing page feita para o celular, um agendamento em 5 passos com lembrete no calendário do celular da cliente e um painel com faturamento, ocupação e perdas com faltas. O preço de R$ 1.000,00 é apresentado junto com quanto ele se paga: cerca de 15 atendimentos, com ticket de ~R$ 70 (hipótese a confirmar com ela). A entrada é de só R$ 100. O motivo para decidir agora é real: fechando esta semana, o sistema entra no ar **antes das festas de fim de ano**.
+
+---
+
+## Contexto da cliente (evidências que sustentam o roteiro)
+
+| Ponto | Evidência | Fonte |
+|---|---|---|
+| Reserva on-line volta para o telefone | "Reserva na Fresha volta pro telefone ('Ligar para fazer reserva')" | Planilha de prospecção, linha Studio Laudiceia Santos |
+| Agenda manual sem lembrete | "agenda manual sem lembrete; sem página própria" | Planilha de prospecção |
+| Ela já demonstrou interesse | Status "Respondeu" | Planilha de prospecção |
+| Horário e endereço reais | Ter–sáb, 10h–19h · R. Harry Dannenberg, 405 | `src/data/demo.ts` (dados públicos da listagem) |
+| Domínio sugerido | `studiolaudiceiasantos.com.br` (ainda não registrado) | `src/data/demo.ts` |
+
+**Atenção:** a mensagem de prospecção prometeu "lembrete no WhatsApp", mas **o MVP envia o lembrete para o calendário do celular da cliente, sem WhatsApp**. Os slides falam só do calendário.
 
 ---
 
@@ -11,45 +42,45 @@
 
 | # | Slide | Início | Fim | Duração | Gatilho principal |
 |---|---|---|---|---|---|
-| 1 | Gancho: o custo escondido | 00:00 | 00:15 | 15 s | Amplificação da dor / Aversão à perda |
-| 2 | A solução já está pronta | 00:15 | 00:35 | 20 s | Prova (mostrar, não contar) / Efeito de posse |
-| 3 | Pilar 1: Landing Page | 00:35 | 00:50 | 15 s | Prova concreta / Autoridade |
-| 4 | Pilar 2: Agendamento | 00:50 | 01:05 | 15 s | Antes x depois / Redução de atrito |
-| 5 | Pilar 3: Dashboard | 01:05 | 01:20 | 15 s | Controle / Aversão à perda (dinheiro visível) |
-| 6 | Oferta e pagamento | 01:20 | 01:40 | 20 s | Ancoragem de valor / Entrada com baixo atrito |
-| 7 | Autonomia e próximo passo | 01:40 | 02:00 | 20 s | Reversão de risco / Propriedade / CTA |
+| 1 | O que ela já tem e o que está perdendo | 00:00 | 00:15 | 15 s | Amplificação da dor · Aversão à perda |
+| 2 | A solução já está pronta | 00:15 | 00:35 | 20 s | Mostrar em vez de contar · Efeito de posse |
+| 3 | Pilar 1: Landing Page | 00:35 | 00:50 | 15 s | Prova concreta · Autoridade |
+| 4 | Pilar 2: Agendamento | 00:50 | 01:05 | 15 s | Antes x depois · Redução de atrito |
+| 5 | Pilar 3: Dashboard | 01:05 | 01:20 | 15 s | Controle · Prejuízo visível em R$ |
+| 6 | Oferta, retorno e pagamento | 01:20 | 01:40 | 20 s | Ancoragem de valor · Entrada com baixo atrito |
+| 7 | Autonomia e próximo passo | 01:40 | 02:00 | 20 s | Reversão de risco · Propriedade · Urgência real · CTA |
 | | **Total** | | | **120 s** | |
 
 ---
 
-## SLIDE 1 · O custo escondido da agenda no WhatsApp
+## SLIDE 1 · A procura já chega. A reserva ainda não.
 
 - **Tempo:** 00:00–00:15 (15 s)
-- **Gatilho:** Amplificação da dor + Aversão à perda
-- **Título no slide:** Cada mensagem sem resposta é uma cadeira vazia.
-- **Microtexto (bullets):**
-  - Hoje: cliente liga, manda mensagem e espera.
-  - Agenda manual, sem lembrete, sem números.
+- **Gatilho:** Amplificação da dor + Aversão à perda (contado como oportunidade, sem soar como falha dela)
+- **Título no slide:** Sua cliente já te encontra. Falta conseguir marcar.
+- **Microtexto:**
+  - Hoje: "Ligar para fazer reserva".
+  - Mensagem sem resposta vira cadeira vazia.
 - **Direção visual / layout:**
-  - `[Mockup de celular com conversa de WhatsApp: "Tem horário sábado?" sem resposta]`
-  - `[Ícone de cadeira de salão vazia ou relógio, em segundo plano]`
-  - Layout dividido: frase grande à esquerda, mockup à direita. Sem dados nem gráficos neste slide.
+  - `[Recorte do botão "Ligar para fazer reserva" da listagem atual, ou mockup equivalente]`
+  - `[Mockup de celular: mensagem "Tem horário sábado?" sem resposta]`
+  - Layout dividido: frase grande à esquerda, mockup à direita. Sem gráficos.
 
 ---
 
-## SLIDE 2 · O sistema do seu estúdio já existe
+## SLIDE 2 · Já construí. Com o nome do seu estúdio.
 
 - **Tempo:** 00:15–00:35 (20 s)
 - **Gatilho:** Mostrar em vez de contar + Efeito de posse ("já é seu")
-- **Título no slide:** Já construí. Com o nome do seu estúdio.
-- **Microtexto (bullets):**
-  - Site + Agenda online + Painel de resultados.
-  - No ar agora: studio-laudiceia-santos.vercel.app
+- **Título no slide:** Studio Laudicéia Santos: já está no ar.
+- **Microtexto:**
+  - Site + Agenda on-line + Painel de resultados.
+  - Abra agora: studio-laudiceia-santos.vercel.app
 - **Direção visual / layout:**
-  - `[Print real do topo da Landing Page (vídeo de abertura + selo "Terça a sábado · 10h às 19h · Vila Carmosina")]`
-  - `[QR Code para studio-laudiceia-santos.vercel.app]`
-  - `[Diagrama 3-em-1: três blocos conectados → Landing Page · Agendamento · Dashboard]`
-  - **Cue de transição:** o apresentador abre o link ao vivo neste slide.
+  - `[Print real do topo da Landing Page com o selo "Terça a sábado · 10h às 19h · Vila Carmosina"]`
+  - `[QR Code grande para studio-laudiceia-santos.vercel.app]`
+  - `[Diagrama 3 em 1: três blocos conectados → Landing Page · Agendamento · Dashboard]`
+  - **Cue:** o apresentador pede para ela abrir o link no próprio celular.
 
 ---
 
@@ -58,21 +89,15 @@
 - **Tempo:** 00:35–00:50 (15 s)
 - **Gatilho:** Prova concreta + Autoridade
 - **Título no slide:** Sua vitrine, feita para o celular.
-- **Microtexto (bullets):**
+- **Microtexto:**
   - Feminino, masculino, infantil e beleza.
-  - 15 serviços com preço "a partir de".
-  - Depoimentos, dúvidas, mapa e botão fixo "Agendar".
+  - 15 serviços com duração e preço.
+  - Dúvidas, mapa e botão fixo "Agendar".
 - **Direção visual / layout:**
-  - `[Print real da Landing Page no celular: seção "Cortes e beleza em geral" com os 4 cartões de categoria]`
-  - `[Print da rolagem horizontal "Serviços do studio" com duração e preço]`
-  - `[Destaque na barra fixa inferior "Agendar meu horário" (mobile)]`
-  - Layout: 2 mockups de celular lado a lado + 3 bullets curtos.
-
-**Base no código (não exibir no slide):**
-- `src/app/page.tsx`: 12 seções imersivas (vídeo controlado pela rolagem, categorias, serviços em rolagem horizontal, "Como funciona", lembrete, equipe, depoimentos, FAQ, chamada, localização com Google Maps).
-- `src/components/MobileCta.tsx`: barra fixa "Agendar meu horário" no celular.
-- `src/data/demo.ts`: 15 serviços; endereço, telefone e horário reais (ter–sáb, 10h–19h).
-- Dados estruturados de SEO (`BeautySalon`/`HairSalon`) para o Google, com bairros atendidos.
+  - `[Print mobile: seção "Cortes e beleza em geral" com os 4 cartões de categoria]`
+  - `[Print mobile: rolagem horizontal "Serviços do studio" com duração e "a partir de"]`
+  - `[Destaque na barra fixa inferior "Agendar meu horário"]`
+  - Layout: 2 celulares lado a lado + 3 bullets curtos.
 
 ---
 
@@ -80,86 +105,94 @@
 
 - **Tempo:** 00:50–01:05 (15 s)
 - **Gatilho:** Comparativo antes x depois + Redução de atrito
-- **Título no slide:** A cliente marca sozinha. Em 5 passos.
-- **Microtexto (bullets):**
+- **Título no slide:** Ela marca sozinha. Em 5 passos.
+- **Microtexto:**
   - Só aparecem horários realmente livres.
-  - Lembrete direto no calendário do celular.
-  - Ela mesma remarca ou cancela.
+  - Lembrete no calendário do celular dela.
+  - Imprevisto? Ela mesma remarca.
 - **Direção visual / layout:**
-  - `[Comparativo Antes vs. Depois]`: à esquerda "Mensagem → espera → anotar no caderno"; à direita "Link → horário livre → confirmado".
-  - `[Print do passo 4 "Escolha data e horário" (calendário + grade de horários)]`
-  - `[Print da confirmação com "Quando quer receber o aviso?" (1 dia, 3 h, 1 h ou 30 min antes)]`
-  - Barra de progresso "Passo 1 de 5" como elemento gráfico.
-
-**Base no código (não exibir no slide):**
-- `src/app/agendar/BookingFlow.tsx`: 5 passos (Categoria → Serviço → Profissional ou "Qualquer disponível" → Data e horário → Dados); valida celular com DDD; campo "Nome da criança" no infantil; bloqueia horário que acabou de ser ocupado.
-- `src/lib/slots.ts`: calcula horários livres pela duração do serviço, expediente, bloqueios e agenda de cada profissional; janela de 60 dias, intervalos de 30 min.
-- `src/lib/calendar.ts` + `AddToCalendar.tsx`: arquivo `.ics` para iPhone/Android com os alarmes escolhidos, endereço e link de remarcar; remarcação atualiza o mesmo evento; cancelamento tira o evento da agenda.
-- `src/app/agendar/gerenciar/`: cliente remarca/cancela sozinha até 2 h antes (ou busca pelo celular).
-- **Atenção:** o lembrete é no **calendário do celular**, não por WhatsApp. Não prometer lembrete por WhatsApp.
+  - `[Comparativo Antes vs. Depois]`: **Antes** "Ligar → esperar → anotar no caderno" · **Depois** "Link → horário livre → confirmado".
+  - `[Print do passo "Escolha data e horário" (calendário + grade de horários)]`
+  - `[Print da confirmação: "Quando quer receber o aviso?" (1 dia, 3 h, 1 h ou 30 min antes)]`
+  - Barra "Passo 1 de 5" como elemento gráfico.
 
 ---
 
 ## SLIDE 5 · Pilar 3: Dashboard de resultados
 
 - **Tempo:** 01:05–01:20 (15 s)
-- **Gatilho:** Controle e clareza + Aversão à perda (prejuízo visível em R$)
+- **Gatilho:** Controle + Aversão à perda (prejuízo em R$ na tela)
 - **Título no slide:** Seu estúdio em números. Num painel só.
-- **Microtexto (bullets):**
-  - Faturamento, ticket médio, ocupação e faltas.
-  - Quanto você perdeu com faltas.
-  - Clientes para chamar de volta.
+- **Microtexto:**
+  - Faturamento, ticket médio, ocupação, faltas.
+  - Quanto as faltas custaram.
+  - Quem está na hora de voltar.
 - **Direção visual / layout:**
-  - `[Print do Dashboard de Resultados: linha com 6 KPIs (Faturamento, Atendimentos concluídos, Ticket médio, Ocupação da agenda, Taxa de faltas, Clientes novos)]`
-  - `[Zoom no painel "Cancelamentos e faltas" com "Valor perdido com faltas"]`
-  - `[Zoom na tabela "Clientes para chamar de volta"]`
+  - `[Print do Dashboard: linha com os 6 indicadores]`
+  - `[Zoom: "Valor perdido com faltas"]`
+  - `[Zoom: tabela "Clientes para chamar de volta"]`
   - Rodapé pequeno: "Dados ilustrativos do protótipo."
-
-**Base no código (não exibir no slide):**
-- `src/app/admin/dashboard/page.tsx` + `src/lib/metrics.ts`: filtros por período (este mês, mês passado, 90 dias, personalizado) e por profissional; 6 KPIs; "Quem mais vende"; serviços mais vendidos; faturamento dos últimos 6 meses; novos x recorrentes; ocupação por dia da semana; cancelamentos e faltas com valor perdido; clientes para chamar de volta (retoque de raiz, manutenção da cor em 45 dias, corte masculino em 30, progressiva em 90); origem do agendamento; formas de pagamento.
-- `src/app/admin/agenda/page.tsx`: agenda Dia/Semana/Mês, novo agendamento manual, bloqueio de horário/folga, status (Confirmado, Concluído, Faltou, Cancelado, Retoque), concluir com valor e forma de pagamento, remarcar.
-- `src/app/admin/clientes/page.tsx`: busca por nome/telefone/e-mail, histórico, última visita, próximo horário e total gasto.
-- Acesso por perfil: **Administradora** vê o Dashboard; **Profissional** vê agenda e clientes.
 
 ---
 
-## SLIDE 6 · Oferta: 3 sistemas, 5 dias, entrada de R$ 100
+## SLIDE 6 · 3 sistemas, 5 dias, R$ 100 para começar
 
 - **Tempo:** 01:20–01:40 (20 s)
-- **Gatilho:** Ancoragem de valor + Entrada com baixo atrito
-- **Título no slide:** 3 sistemas integrados. Entregue em até 5 dias úteis.
-- **Microtexto (bullets):**
-  - Investimento total: **R$ 1.000,00**.
-  - Comece com só 10%: **R$ 100,00 de sinal**.
+- **Gatilho:** Ancoragem de valor (preço junto com retorno) + Entrada com baixo atrito
+- **Título no slide:** 3 sistemas integrados. No ar em até 5 dias úteis.
+- **Microtexto:**
+  - Investimento: **R$ 1.000,00**. Se paga com ~15 atendimentos.
+  - Comece com **R$ 100 de sinal** (10%).
   - Cartão, boleto ou Pix parcelado.
 - **Direção visual / layout:**
-  - `[Pilha de valor: 3 blocos empilhados (Landing Page + Agendamento + Dashboard) somando "Ecossistema completo"]`
-  - `[Bloco de preço em destaque: R$ 1.000,00 | abaixo, menor: "Sinal de R$ 100 para começar"]`
-  - `[Linha do tempo com 5 marcos: Dia 1 → Dia 5 "No ar"]`
+  - `[Pilha de valor: Landing Page + Agendamento + Dashboard = Ecossistema completo]`
+  - `[Bloco de preço: R$ 1.000,00 em destaque; abaixo, menor: "Sinal de R$ 100 para começar"]`
+  - `[Linha do tempo Dia 1 → Dia 5 (ver plano abaixo)]`
   - `[3 ícones de pagamento: cartão · boleto · Pix]`
   - **Não** mostrar preço riscado, desconto ou valor abaixo de R$ 1.000,00.
 
+**Retorno do investimento (anotação do apresentador; não vai para o slide):**
+
+| Cenário | Atendimentos recuperados/mês* | Receita extra/mês (ticket R$ 70) | Se paga em |
+|---|---|---|---|
+| Conservador | 2 | R$ 140 | ~7 meses |
+| Moderado | 4 | R$ 280 | ~3,5 meses |
+| Otimista | 8 | R$ 560 | ~2 meses |
+
+*Atendimentos que hoje se perdem por mensagem sem resposta, falta sem lembrete ou cliente que esqueceu de voltar.
+**Premissas:** o ticket de R$ 70 é **hipótese** (preço ilustrativo do corte feminino no protótipo). Confirme o ticket real com ela antes do pitch e refaça a conta: 1.000 ÷ ticket = atendimentos para se pagar. Não há custo mensal de mensalidade no escopo apresentado.
+
+**Plano de entrega (proposta; ajustar com a cliente):**
+
+| Dia | Etapa | Entrega |
+|---|---|---|
+| 1 | Base | Registro do domínio, criação do e-mail do estúdio, coleta de fotos, equipe, serviços e preços reais |
+| 2–3 | Personalização | Conteúdo real no site, agenda configurada com a equipe e os horários, dados salvos em servidor |
+| 4 | Validação | Laudicéia testa o agendamento e o painel; ajustes finais |
+| 5 | No ar | Site no domínio próprio, entrega de todos os acessos e orientação de uso |
+
 ---
 
-## SLIDE 7 · 100% seu, sem depender de ninguém
+## SLIDE 7 · 100% seu. E no ar antes das festas.
 
 - **Tempo:** 01:40–02:00 (20 s)
-- **Gatilho:** Reversão de risco + Autonomia/Propriedade + Chamada para ação
+- **Gatilho:** Reversão de risco + Autonomia/Propriedade + Urgência real (fim de ano) + Chamada para ação
 - **Título no slide:** Tudo no seu nome. Todos os acessos com você.
-- **Microtexto (bullets):**
+- **Microtexto:**
   - Seu domínio: studiolaudiceiasantos.com.br
-  - E-mail exclusivo do estúdio, com tudo ligado a ele.
-  - Próximo passo: sinal hoje, início amanhã.
+  - E-mail do estúdio, com tudo ligado a ele.
+  - Sinal hoje, no ar antes das festas.
 - **Direção visual / layout:**
-  - `[Diagrama de Propriedade 100% da Cliente: centro "Laudicéia" → setas para Domínio · E-mail do estúdio · Site · Agenda · Dashboard]`
-  - `[Checklist de entrega: ✓ Domínio ✓ E-mail ✓ Senhas e acessos entregues no dia 5]`
-  - `[Botão/CTA grande: "Fechar com sinal de R$ 100"]` + `[QR Code do MVP repetido]`
+  - `[Diagrama de propriedade 100% da cliente: centro "Laudicéia" → Domínio · E-mail do estúdio · Site · Agenda · Dashboard]`
+  - `[Checklist: ✓ Domínio ✓ E-mail ✓ Senhas e acessos entregues no dia 5]`
+  - `[CTA grande: "Começar com R$ 100"]` + `[QR Code do MVP repetido]`
 
 ---
 
 ## Observações para o agente de slides
 
-1. **Até 18 palavras por slide** no texto visível. Nada de blocos de texto.
-2. Prints: usar **telas reais** do MVP (`/`, `/agendar`, `/agendar/confirmado`, `/admin/dashboard`). Login da área interna é simulado: qualquer e-mail/senha, perfil "Administradora".
-3. Equipe, preços, fotos e números do painel são **ilustrativos** no protótipo; não apresentá-los como dados reais do estúdio.
-4. Não aplicar cores/fontes do site do salão nos slides; usar a identidade visual do apresentador.
+1. **Até 18 palavras visíveis por slide.** Nada de blocos de texto.
+2. Prints: usar **telas reais** do MVP (`/`, `/agendar`, `/agendar/confirmado`, `/admin/dashboard`). O login da área interna é simulado: qualquer e-mail e senha, perfil "Administradora".
+3. Equipe (Rafael e Priscila), preços, fotos, depoimentos e números do painel são **ilustrativos** no protótipo. Não apresentá-los como dados reais do estúdio.
+4. Não usar cores e fontes do site do salão; usar a identidade visual do apresentador.
+5. Preço único de R$ 1.000,00. Sem planos alternativos e sem desconto no deck.
